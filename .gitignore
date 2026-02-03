@@ -1,0 +1,7 @@
+.idea/
+.venv/
+*.pyc
+__pycache__/
+redis.aof
+redis.rdb
+*.rdb.tmp
